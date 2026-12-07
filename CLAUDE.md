@@ -49,7 +49,10 @@ UX/UI 수업 기획을 실제로 동작하게 만든 모바일 웹사이트입�
 | `style.css` | 디자인 토큰(색·간격·둥글기)과 전체 스타일, 애니메이션 |
 | `data.js` | 방 10개, 인원 범위(1~8명, 기본 4명), 운영 시간, 고정 예약 시간 |
 | `app.js` | 화면 렌더링, 인라인 SVG 아이콘, 빈 방 계산, History 관리, 예약 저장, 테스트 모드 |
-| `README.md` | 제출용 프로젝트 소개 |
+| `README.md` | 제출용 보고서(개요, 근거, 기능별 캡처, 평가 계획, 측정 결과, 한계) |
+| `PROMPTS.md` | 개발 과정 프롬프트 원문(#1~#5) |
+| `docs/images/` | README용 화면 캡처 9장(390×844, 2배) |
+| `tools/capture.mjs` | 캡처 스크립트(playwright-core, 설치된 Chrome 사용). `tools/node_modules`는 커밋하지 않는다 |
 | `docs/traceability.md` | 기획서 항목과 구현의 대조표(제출용) |
 | `docs/223621_이성빈_*.md` | 기획 문서 5개 |
 

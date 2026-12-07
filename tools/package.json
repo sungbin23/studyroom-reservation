@@ -1,0 +1,12 @@
+{
+  "name": "studyroom-capture-tools",
+  "private": true,
+  "description": "README용 화면 캡처 스크립트. 사이트 자체는 이 의존성을 쓰지 않습니다.",
+  "type": "module",
+  "scripts": {
+    "capture": "node capture.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}
